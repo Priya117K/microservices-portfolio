@@ -1,4 +1,13 @@
+from flask import Flask, jsonify, request
+from flask_cors import CORS
 
+app = Flask(__name__)
+CORS(
+    app,
+    resources={r"/*": {"origins": "*"}},
+    methods=["GET", "POST", "OPTIONS"],
+    allow_headers=["Content-Type", "Authorization"],
+)
 
 ORDERS = [
     {"id": 101, "product_id": 1, "quantity": 1, "status": "confirmed"},
