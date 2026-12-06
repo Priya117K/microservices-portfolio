@@ -1,4 +1,4 @@
-# 🚀 Containerized Microservices E-Commerce Platform
+#   Containerized Microservices E-Commerce Platform
 
 A **production-style, containerized e-commerce platform** built using a modern microservices architecture. The project combines a responsive SaaS dashboard, independently deployable Flask services, persistent MySQL storage, and Docker Compose orchestration into a complete full-stack application.
 
