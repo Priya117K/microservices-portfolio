@@ -10,21 +10,21 @@ A **production-style, containerized e-commerce platform** built using a modern m
 
 ---
 
-## ✨ Overview
+##  Overview
 
 This project demonstrates how a traditional monolithic e-commerce application can be structured as a set of **independent microservices**, each responsible for a specific business capability.
 
 The application provides:
 
-* 🛒 Interactive e-commerce shopping experience
-* 🔐 Dedicated authentication service
-* 📦 Independent product management service
-* 🧾 Order processing service
-* 💾 Persistent MySQL database storage
-* 📊 Real-time service health monitoring
-* 🐳 Fully containerized development environment
-* 🎨 Modern SaaS-style dashboard interface
-* 🔄 REST-based communication between services
+*  Interactive e-commerce shopping experience
+*  Dedicated authentication service
+*  Independent product management service
+*  Order processing service
+*  Persistent MySQL database storage
+*  Real-time service health monitoring
+*  Fully containerized development environment
+*  Modern SaaS-style dashboard interface
+*  REST-based communication between services
 
 The entire application can be started with a **single Docker Compose command**.
 
