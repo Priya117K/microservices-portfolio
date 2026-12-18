@@ -112,9 +112,9 @@ Each backend service runs inside its own container, allowing the services to be 
 
 ---
 
-# 🎯 Key Features
+#  Key Features
 
-## 🖥️ Modern SaaS Dashboard
+##  Modern SaaS Dashboard
 
 A responsive dashboard-inspired interface designed around a modern SaaS experience.
 
@@ -134,7 +134,7 @@ A responsive dashboard-inspired interface designed around a modern SaaS experien
 
 
 
-## 🔐 Authentication
+##  Authentication
 
 Dedicated authentication microservice responsible for:
 
@@ -143,7 +143,7 @@ Dedicated authentication microservice responsible for:
 * Session persistence
 * Secure communication with protected services
 
-## 📦 Product Service
+##  Product Service
 
 The product microservice provides REST endpoints for:
 
@@ -152,7 +152,7 @@ The product microservice provides REST endpoints for:
 * Product information
 * Frontend product rendering
 
-## 🛒 Shopping Cart & Checkout
+##  Shopping Cart & Checkout
 
 The frontend provides an interactive shopping workflow including:
 
@@ -162,17 +162,17 @@ The frontend provides an interactive shopping workflow including:
 * Checkout workflow
 * Order submission
 
-## 📊 Real-Time Service Monitoring
+##  Real-Time Service Monitoring
 
 The dashboard includes a service-health interface that monitors the availability of individual backend services.
 
 This provides a visual representation of the distributed application's operational state.
 
-## 💾 Persistent Storage
+##  Persistent Storage
 
 MySQL runs inside Docker with persistent volumes, ensuring that application data survives container restarts.
 
-## 🔄 Independent Microservices
+##  Independent Microservices
 
 Each backend capability is isolated into its own service, providing:
 
@@ -184,7 +184,7 @@ Each backend capability is isolated into its own service, providing:
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 ```text
 microservices-portfolio/
@@ -221,7 +221,7 @@ microservices-portfolio/
 
 ---
 
-# 🚀 Getting Started
+#  Getting Started
 
 ## Prerequisites
 
@@ -234,7 +234,7 @@ Docker Desktop should be running before starting the application.
 
 ---
 
-## 📥 Installation
+##  Installation
 
 ### 1. Clone the repository
 
@@ -265,16 +265,16 @@ Docker Compose will:
 
 ---
 
-# 🌐 Access the Application
+#  Access the Application
 
 Once all containers are running:
 
 | Application                  | URL                   |
 | ---------------------------- | --------------------- |
-| 🛍️ **E-Commerce Dashboard** | http://localhost:8080 |
-| 🔐 **Auth Service API**      | http://localhost:5001 |
-| 📦 **Products Service API**  | http://localhost:5002 |
-| 🧾 **Orders Service API**    | http://localhost:5003 |
+|  **E-Commerce Dashboard** | http://localhost:8080 |
+|  **Auth Service API**      | http://localhost:5001 |
+|  **Products Service API**  | http://localhost:5002 |
+|  **Orders Service API**    | http://localhost:5003 |
 
 Open the dashboard in your browser:
 
@@ -284,7 +284,7 @@ http://localhost:8080
 
 ---
 
-# 🐳 Docker Commands
+#  Docker Commands
 
 ### Start the application
 
@@ -328,7 +328,7 @@ docker compose down
 docker compose down -v
 ```
 
-> ⚠️ Removing volumes can delete persisted database data.
+>  Removing volumes can delete persisted database data.
 
 ---
 
@@ -353,7 +353,7 @@ Each service exposes its own REST endpoints and communicates through the Docker 
 
 ---
 
-# 🧠 What This Project Demonstrates
+#  What This Project Demonstrates
 
 This project was built to demonstrate practical understanding of:
 
@@ -371,7 +371,7 @@ This project was built to demonstrate practical understanding of:
 
 ---
 
-# 🔮 Future Improvements
+#  Future Improvements
 
 Potential extensions to the architecture include:
 
@@ -388,7 +388,7 @@ Potential extensions to the architecture include:
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 ### Priyadharshini K
 
@@ -396,16 +396,16 @@ Potential extensions to the architecture include:
 
 Built as a full-stack portfolio project exploring **microservices, containerization, backend engineering, and modern web application architecture**.
 
-🔗 **GitHub:**
+ **GitHub:**
 https://github.com/Priya117K
 
-🔗 **Portfolio:**
+ **Portfolio:**
 https://portfolio-deployers7.vercel.app
 
 ---
 
-## ⭐ If you found this project interesting
+##  If you found this project interesting
 
 Feel free to explore the repository, experiment with the architecture, and build upon it.
 
-**Built with React, Flask, MySQL & Docker. 🚀**
+**Built with React, Flask, MySQL & Docker. **
