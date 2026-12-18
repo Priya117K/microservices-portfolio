@@ -30,7 +30,7 @@ The entire application can be started with a **single Docker Compose command**.
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```text
                          ┌─────────────────────────┐
@@ -80,7 +80,7 @@ Each backend service runs inside its own container, allowing the services to be 
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 ### Frontend
 
