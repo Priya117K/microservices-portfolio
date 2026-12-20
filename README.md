@@ -332,7 +332,7 @@ docker compose down -v
 
 ---
 
-# 🔌 API Architecture
+# API Architecture
 
 The backend follows a service-oriented REST architecture.
 
